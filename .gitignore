@@ -1,0 +1,26 @@
+﻿# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Index de recherche local
+index/
+
+# Fichiers temporaires
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
