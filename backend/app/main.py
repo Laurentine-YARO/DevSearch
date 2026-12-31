@@ -81,3 +81,9 @@ BASE_DIR = Path(__file__).resolve().parents[2]
 def page_administration():
     admin_file = BASE_DIR / "frontend" / "admin.html"
     return FileResponse(admin_file)
+from backend.app.search.indexer import rebuild_index
+
+@app.on_event("startup")
+def reconstruire_index_recherche():
+    nombre = rebuild_index()
+    print(f"Indexation terminée : {nombre} document(s) indexé(s).")
