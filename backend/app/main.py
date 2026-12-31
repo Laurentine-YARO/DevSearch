@@ -86,4 +86,4 @@ from backend.app.search.indexer import rebuild_index
 @app.on_event("startup")
 def reconstruire_index_recherche():
     nombre = rebuild_index()
-    print(f"Indexation terminée : {nombre} document(s) indexé(s).")
+    print(f"Indexation terminee : {nombre} document(s) indexe(s).")
